@@ -125,6 +125,32 @@ export const techStack = {
 
 export const projects = [
   {
+    id: 'petergraph',
+    title: 'Petergraph',
+    tag: 'Website · Photography',
+    year: '2025',
+    role: 'Frontend Developer',
+    cover: petergraphCover,
+    summary:
+      'A photography studio website for Petergraph — hero, service and portfolio sections, built as a responsive React site.',
+    description:
+      'Petergraph is the website for a photography studio (Pesona). The brief was simple: let the photos do the talking. I built the hero section with clear calls to action, the service and portfolio structure, and a clean navigation across Beranda, Tentang Kami, Order, Portfolio and Hubungi Kami — with every section adapting from mobile to desktop.',
+    stack: ['React.js', 'JavaScript', 'CSS'],
+    highlights: [
+      { label: 'Pages', value: '5 sections' },
+      { label: 'Hero CTAs', value: '2 actions' },
+      { label: 'Layout', value: 'Responsive' },
+    ],
+    features: [
+      'Hero with primary calls to action (Pesan Sekarang / Lihat Portfolio)',
+      'Navigation for Beranda, Tentang Kami, Order, Portfolio and Hubungi Kami',
+      'Service section and photography portfolio gallery',
+      'Photography-first layout with large imagery',
+      'Responsive layout that works from phone to desktop',
+    ],
+    links: [{ label: 'Live site', href: '#' }],
+  },
+  {
     id: 'parmafood',
     title: 'ParmaFood',
     tag: 'Web App · Food Ordering',
@@ -151,36 +177,10 @@ export const projects = [
     links: [{ label: 'Repository', href: '#' }],
   },
   {
-    id: 'sirps',
-    title: 'SiRPS',
-    tag: 'Mobile · AI Chatbot',
-    year: '2025',
-    role: 'Mobile & AI Integration',
-    cover: sirpsCover,
-    summary:
-      'A mobile AI study assistant that only answers inside the course syllabus (RPS) — questions outside that scope are politely declined.',
-    description:
-      'SiRPS is a mobile academic assistant. Students ask about topics, grading weights, schedules or learning outcomes, and the chatbot answers only from that course\u2019s RPS document. Building the scope guardrail was the hard part: retrieval from the RPS is injected into every prompt, and the assistant refuses off-topic questions instead of guessing.',
-    stack: ['Flutter', 'Dart', 'DeepSeek API', 'REST API'],
-    highlights: [
-      { label: 'Model', value: 'DeepSeek' },
-      { label: 'Scope', value: 'Per course' },
-      { label: 'Platform', value: 'Android & iOS' },
-    ],
-    features: [
-      'Streaming chat so answers appear as they are generated',
-      'Course RPS injected as context for every prompt',
-      'Guardrail: politely declines questions outside the RPS',
-      'Conversation history per course',
-      'Mobile-first UI with typing indicator and network error handling',
-    ],
-    links: [{ label: 'Repository', href: '#' }],
-  },
-  {
     id: 'chatbotai',
     title: 'Chatbot AI',
     tag: 'Web · AI Chatbot',
-    year: '2025',
+    year: '2026',
     role: 'Frontend & AI Integration',
     cover: chatbotaiCover,
     summary:
@@ -203,30 +203,30 @@ export const projects = [
     links: [{ label: 'Repository', href: '#' }],
   },
   {
-    id: 'petergraph',
-    title: 'Petergraph',
-    tag: 'Website · Photography',
+    id: 'sirps',
+    title: 'SiRPS',
+    tag: 'Mobile · AI Chatbot',
     year: '2026',
-    role: 'Frontend Developer',
-    cover: petergraphCover,
+    role: 'Mobile & AI Integration',
+    cover: sirpsCover,
     summary:
-      'A photography studio website for Petergraph — hero, service and portfolio sections, built as a responsive React site.',
+      'A mobile AI study assistant that only answers inside the course syllabus (RPS) — questions outside that scope are politely declined.',
     description:
-      'Petergraph is the website for a photography studio (Pesona). The brief was simple: let the photos do the talking. I built the hero section with clear calls to action, the service and portfolio structure, and a clean navigation across Beranda, Tentang Kami, Order, Portfolio and Hubungi Kami — with every section adapting from mobile to desktop.',
-    stack: ['React.js', 'JavaScript', 'CSS'],
+      'SiRPS is a mobile academic assistant. Students ask about topics, grading weights, schedules or learning outcomes, and the chatbot answers only from that course\u2019s RPS document. Building the scope guardrail was the hard part: retrieval from the RPS is injected into every prompt, and the assistant refuses off-topic questions instead of guessing.',
+    stack: ['Flutter', 'Dart', 'DeepSeek API', 'REST API'],
     highlights: [
-      { label: 'Pages', value: '5 sections' },
-      { label: 'Hero CTAs', value: '2 actions' },
-      { label: 'Layout', value: 'Responsive' },
+      { label: 'Model', value: 'DeepSeek' },
+      { label: 'Scope', value: 'Per course' },
+      { label: 'Platform', value: 'Android & iOS' },
     ],
     features: [
-      'Hero with primary calls to action (Pesan Sekarang / Lihat Portfolio)',
-      'Navigation for Beranda, Tentang Kami, Order, Portfolio and Hubungi Kami',
-      'Service section and photography portfolio gallery',
-      'Photography-first layout with large imagery',
-      'Responsive layout that works from phone to desktop',
+      'Streaming chat so answers appear as they are generated',
+      'Course RPS injected as context for every prompt',
+      'Guardrail: politely declines questions outside the RPS',
+      'Conversation history per course',
+      'Mobile-first UI with typing indicator and network error handling',
     ],
-    links: [{ label: 'Live site', href: '#' }],
+    links: [{ label: 'Repository', href: '#' }],
   },
 ]
 
