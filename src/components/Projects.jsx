@@ -144,7 +144,7 @@ function ProjectModal({ project, onClose }) {
                 key={h.label}
                 className="rounded-2xl border border-white/10 bg-white/[0.04] px-4 py-4"
               >
-                <p className="font-display text-2xl font-semibold text-brand-red md:text-[2rem]">
+                <p className="font-display text-2xl font-semibold text-brand-red-soft md:text-[2rem]">
                   {h.value}
                 </p>
                 <p className="mt-1 font-body text-[10px] uppercase tracking-[0.16em] text-white/45 md:text-[11px]">
@@ -161,7 +161,7 @@ function ProjectModal({ project, onClose }) {
             <ul className="mt-4 flex flex-col gap-3">
               {project.features.map((f) => (
                 <li key={f} className="flex gap-3">
-                  <span className="mt-[7px] h-1.5 w-1.5 shrink-0 rounded-full bg-brand-red" />
+                  <span className="mt-[7px] h-1.5 w-1.5 shrink-0 rounded-full bg-brand-red-soft" />
                   <span className="font-body text-sm leading-relaxed text-white/75 md:text-[0.9375rem] md:leading-7">
                     {f}
                   </span>

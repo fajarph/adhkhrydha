@@ -32,7 +32,7 @@ function SkillBar({ name, level, index }) {
       </div>
       <div className="mt-2 h-[6px] w-full overflow-hidden rounded-full bg-black/10">
         <div
-          className="h-full rounded-full bg-[linear-gradient(90deg,#9c383c,#b4171e)] transition-[width] duration-[1200ms] ease-[cubic-bezier(.22,1,.36,1)]"
+          className="h-full rounded-full bg-[linear-gradient(90deg,#1c2c40,#2b4360)] transition-[width] duration-[1200ms] ease-[cubic-bezier(.22,1,.36,1)]"
           style={{
             width: inView ? `${level}%` : '0%',
             transitionDelay: `${index * 80}ms`,
@@ -67,7 +67,7 @@ function TechStack() {
         <div className="mt-10 flex flex-wrap items-center gap-3 md:mt-14 md:gap-4">
           {techStack.steps.map((step, i) => (
             <Reveal key={step} delay={i * 70} className="flex items-center gap-3 md:gap-4">
-              <div className="group rounded-[50px] bg-[linear-gradient(#000,#9c383c)] p-[3px] transition-transform duration-300 hover:-translate-y-1 md:p-[4px]">
+              <div className="group rounded-[50px] bg-[linear-gradient(#000,#35506f)] p-[3px] transition-transform duration-300 hover:-translate-y-1 md:p-[4px]">
                 <div className="flex h-11 items-center justify-center rounded-[46px] bg-white px-5 transition-colors duration-300 group-hover:bg-transparent md:h-[4.625rem] md:px-9">
                   <span className="font-display text-base text-black transition-colors duration-300 group-hover:text-white md:text-2xl">
                     {step}

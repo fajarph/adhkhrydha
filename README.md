@@ -77,8 +77,8 @@ tidak perlu menyentuh komponen. Kalau terasa aneh, pastikan zoom browser di **10
 src/
   data/site.js        # SEMUA konten: profil, services, stack, projects, footer
   components/
-    Hero.jsx          # hero merah, foto profil, download CV, socials, marquee
-    About.jsx         # bio + band merah + polaroid + statistik
+    Hero.jsx          # hero navy, foto profil, download CV, socials, marquee
+    About.jsx         # bio + band navy + polaroid + statistik
     Services.jsx      # 6 layanan (pill 01–06)
     TechStack.jsx     # tools & tech stack + progress bar + CTA
     Projects.jsx      # 4 project card → modal detail (?project=id)
@@ -110,10 +110,14 @@ Tutup dengan tombol ×, klik backdrop, atau tombol `Esc`.
 
 | Token | Nilai |
 |---|---|
-| `--color-brand-red` | `#B4171E` |
-| `--color-brand-red-deep` | `#9C383C` |
-| `--color-brand-gray` | `#595959` |
+| `--color-brand-red` | `#2B4360` |
+| `--color-brand-red-deep` | `#1C2C40` |
+| `--color-brand-red-soft` | `#AFC4DC` |
+| `--color-brand-gray` | `#56606F` |
 | `--font-display` | Oswald |
 | `--font-body` | Poppins |
+
+> Catatan: nama token sengaja tetap `brand-red*` (warisan palet lama) agar class
+> `bg-brand-red` / `text-brand-red` di komponen tetap jalan — palet visualnya kini **navy**.
 
 Spek layout lengkap ada di `DESIGN-SPEC.md`.

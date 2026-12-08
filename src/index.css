@@ -1,9 +1,16 @@
 @import "tailwindcss";
 
 @theme {
-  --color-brand-red: #b4171e;
-  --color-brand-red-deep: #9c383c;
-  --color-brand-gray: #595959;
+  /* Palet navy kalem (menggantikan merah).
+     Nama token sengaja TETAP "brand-red" supaya seluruh class
+     di komponen (bg-brand-red, text-brand-red, dst.) tidak berubah
+     dan UI/layout tetap persis sama — hanya warnanya yang berganti.
+     Nilai lama: #b4171e / #9c383c */
+  --color-brand-red: #0B1849;
+  --color-brand-red-deep: #0B1849;
+  /* aksen terang untuk teks/ikon di atas latar gelap (modal, section abu) */
+  --color-brand-red-soft: #0B1849;
+  --color-brand-gray: #304B8E;
   --color-brand-border: #555555;
 
   --font-display: "Oswald", sans-serif;

@@ -10,10 +10,10 @@ function ServicePill({ num, label, index }) {
           index % 2 === 1 ? 'md:pl-[18%]' : ''
         }`}
       >
-        <span className="w-16 shrink-0 font-display text-6xl font-bold leading-none text-brand-red transition-colors duration-300 group-hover:text-white md:w-auto md:text-[6rem]">
+        <span className="w-16 shrink-0 font-display text-6xl font-bold leading-none text-brand-red-soft transition-colors duration-300 group-hover:text-white md:w-auto md:text-[6rem]">
           {num}
         </span>
-        <div className="flex h-16 min-w-0 flex-1 items-center rounded-[50px] bg-brand-red/50 px-6 transition-all duration-300 group-hover:bg-brand-red group-hover:shadow-[0_10px_40px_-12px_rgba(180,23,30,0.9)] md:h-[7.5rem] md:px-10">
+        <div className="flex h-16 min-w-0 flex-1 items-center rounded-[50px] bg-brand-red/50 px-6 transition-all duration-300 group-hover:bg-brand-red group-hover:shadow-[0_10px_40px_-12px_rgba(43,67,96,0.9)] md:h-[7.5rem] md:px-10">
           <span className="font-display text-2xl font-normal text-white md:text-[2.75rem]">{label}</span>
         </div>
       </div>
@@ -53,7 +53,7 @@ function Services() {
           </Reveal>
           <Reveal variant="right" delay={140} className="md:justify-self-end">
             <div className="group inline-flex items-start gap-4 rounded-3xl border border-white/25 bg-white/5 p-6 backdrop-blur-sm transition-colors hover:bg-white/10">
-              <SparkIcon className="mt-1 h-6 w-6 shrink-0 text-brand-red transition-transform duration-500 group-hover:rotate-90 md:h-8 md:w-8" />
+              <SparkIcon className="mt-1 h-6 w-6 shrink-0 text-brand-red-soft transition-transform duration-500 group-hover:rotate-90 md:h-8 md:w-8" />
               <p className="whitespace-pre-line font-display text-2xl leading-tight text-white md:text-[2.25rem]">
                 {services.note}
               </p>
