@@ -3,7 +3,7 @@ import parmafoodCover from '../assets/images/project-parmafood.jpg'
 import sirpsCover from '../assets/images/project-sirps.jpg'
 import chatbotaiCover from '../assets/images/project-chatbotai.jpg'
 import petergraphCover from '../assets/images/project-petergraph.jpg'
-import { InstagramIcon, GithubIcon, LinkedinIcon } from '../components/Icons.jsx'
+import { InstagramIcon, LinkedinIcon } from '../components/Icons.jsx'
 
 /* ============================================================
    EDIT SEMUA DATA PRIBADI DI FILE INI.
@@ -19,23 +19,23 @@ export const profile = {
   role: 'Frontend Developer',
   tagline: 'Welcome To My Portfolio',
   // baris kecil di bawah nama pada hero
-  heroLine: 'Frontend Developer · React.js, Node.js & PostgreSQL',
+  heroLine: 'Frontend Developer',
   // ganti file di src/assets/images/profile-photo.jpg
   photo: profilePhoto,
   photoAlt: 'Photo of Wanda Andhika Hero Yudha',
   // ganti file di public/cv.pdf
   cv: '/cv.pdf',
   cvFileName: 'CV-Wanda-Andhika-Hero-Yudha.pdf',
-  email: 'wandaandhikaheroyudha@gmail.com',
+  email: 'wandhaandhikaheroyudha@gmail.com',
   phone: '+62 851-5534-4568',
-  location: 'Cikarang, Bekasi',
+  location: 'Karawang, Indonesia',
   availability: 'Open to internship',
 }
 
 export const socials = [
   { Icon: InstagramIcon, label: 'Instagram', href: 'https://www.instagram.com/adhkhrydha/' },
-  { Icon: LinkedinIcon, label: 'LinkedIn', href: 'https://linkedin.com/' },
-  { Icon: GithubIcon, label: 'GitHub', href: 'https://github.com/' },
+  { Icon: LinkedinIcon, label: 'LinkedIn', href: 'https://www.linkedin.com/in/adhkhrydha/' },
+  // { Icon: GithubIcon, label: 'GitHub', href: 'https://github.com/' },
 ]
 
 export const about = {
